@@ -1,0 +1,8 @@
+! ===========================================
+! Hay Day (Supercell)
+! Whitelist para testes
+! Autor: Vinicius Oliveira
+! ===========================================
+
+@@||gw1.mediation.unity3d.com^
+@@||o-sdk.mediation.unity3d.com^
